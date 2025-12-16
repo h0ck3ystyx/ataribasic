@@ -1,0 +1,12 @@
+# Build artifacts
+*.o
+*.dSYM/
+ataribasic
+test_lexer
+test_expr
+test_variables
+test_interpreter
+test_rem_debug
+
+# Interactive test files
+interactive_test.txt
